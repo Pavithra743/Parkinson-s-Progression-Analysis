@@ -1,0 +1,1176 @@
+Actual_UPDRS,Predicted_UPDRS,Confidence_Score,Cluster,Risk,Risk_Explanation,Clinical_Recommendation,Severity_Stage
+43.563,43.445213,0.9692360407811978,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+12.06,11.632304,0.8882928343834517,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.109,14.455802,0.9094209864927126,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.517,17.135874,0.8383602642235981,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.0,31.969923,0.9921443834939841,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.968,26.694454,0.9285542992180789,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.484,19.48047,0.47855444457642804,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+45.824,45.943153,0.9688790812483369,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.371,24.998089,0.9026016896514066,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.538,37.66316,0.9673106639975398,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.489,21.38465,0.9727452939754861,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.408,39.574566,0.9564957083757285,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.893,21.958313,0.982941313299381,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.484,17.374975,0.9715245025755884,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.49,35.394543,0.7637482094771075,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.255,26.987751,0.8086173946671075,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.867,21.053045,0.9514080107983569,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+11.496,11.533968,0.9900833853622639,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.781,33.21039,0.8878508136033859,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.104,28.331669,0.9405366107112895,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.928,31.198233,0.9294196415315131,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.6689,12.4888,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+53.802,52.96441,0.7812348666180156,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+37.485,38.037086,0.8558040191073248,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.324,33.4421,0.969154070170356,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,32.019306,0.994957540092974,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.785,26.910791,0.9671453398605534,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.922,31.082508,0.9580779069553995,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.861,29.830618,0.9920646925014521,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.361,25.274826,0.7613235484593833,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.05,20.571974,0.6024852802601124,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.067,20.285614,0.7959147317586074,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+47.97,47.006012,0.7482220559656346,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.761,25.75309,0.9979340122142166,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.192,18.026466,0.9567653170797078,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.029,18.754011,0.2882715558108103,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+13.658,13.298366,0.9060693617309423,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.854,25.047861,0.9493666444844604,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.691,27.753075,0.9837871154579644,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.307,28.42748,0.968532407895298,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.554,29.235832,0.9168997665492218,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.893,22.12868,0.9384444192709807,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.273,21.276346,0.9991260254256225,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.067,41.07819,0.9970773938246998,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+21.715,23.117813,0.6336081079928422,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.01,12.465164,0.8576977761502973,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.756,42.40454,0.830611670217755,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.73,27.323666,0.8938720906003194,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.569,38.611702,0.9888469435058922,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.471,54.364662,0.9722262942313163,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+54.15,53.937176,0.9444137791565062,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+22.349,22.00496,0.9101421329846678,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.957,29.201517,0.9361361224060845,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+53.572,53.667633,0.9750222062351527,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.647,26.425243,0.9420807890834821,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.423,39.1777,0.9359316541938492,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.835,16.344995,0.8720188206011208,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.281,25.108765,0.6938312558049715,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.27,24.055588,0.7948172948096424,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.983963,0.9958114006225771,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.929,29.070276,0.9631009462679757,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.082,33.90613,0.9540660816160209,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.082,24.006527,0.9802876702018953,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.264,16.27433,0.7361182551637445,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.1699,8.065389,0.7661129703354566,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.365,35.052013,0.8205633119742919,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.891,15.6887,0.9471624687873423,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.0,31.932236,0.982301075323373,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.73,27.404867,0.9150806112110502,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.794,20.954784,0.6968220592329324,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.908,34.178074,0.9294611090638843,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,17.69648,0.6595417951334025,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+37.211,37.47656,0.930640405033983,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.022,16.657906,0.904904478767169,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.156,19.331911,0.9540548947478453,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.953,23.97337,0.7334961122465439,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.413,34.060883,0.908032673037126,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.235,29.185604,0.9870985958224672,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.307,16.486765,0.9530483396449343,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.059,38.37403,0.821097292636693,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.211,37.555336,0.9100650563795681,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.559,15.931969,0.8362296540411399,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.535,32.789444,0.8052729315733508,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.854,24.864664,0.9972147169158012,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+12.318,13.15784,0.7806475560388029,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.11,19.994429,0.7086309643060567,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.073,24.149414,0.9800418938711576,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.489,44.071056,0.6296562621212385,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+45.146,44.08527,0.7229546151736193,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.968,26.632452,0.9123603410875025,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.491,20.140617,0.9084857750736789,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.92,26.594887,0.9150857323815542,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.017,24.392645,0.31456126991310507,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.289,39.034912,0.9336363894126487,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.176,15.963233,0.6832450491201388,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.224,39.383247,0.7804091346653932,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.87,37.16891,0.9219293298743387,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.991,37.95058,0.9894431115181359,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.979,38.119083,0.5142201371250754,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.706,24.086903,0.37814708986804546,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.843,30.821695,0.7443807516553349,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.423,33.699993,0.9276539137511479,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.746,14.812852,0.9825393731510361,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.87,24.925882,0.9854044448687608,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.773,27.502003,0.9292199318232333,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.314,13.866379,0.883088643129485,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.268,44.960587,0.8191076959763766,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+48.45,48.695923,0.9357689643710291,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+34.417,33.55692,0.7753609039763502,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.156,9.793875,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+28.307,28.571531,0.9309087424123668,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.289,40.391613,0.7656171617222434,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.196,39.245716,0.7518013516281037,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.39,46.202263,0.9509661275127519,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.107,31.267122,0.9581786764466058,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.637,40.845226,0.945614691647084,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.663,26.629927,0.9913617889339976,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.34,16.321081,0.733875027054353,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.307,16.742193,0.8863346322917328,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.424,33.9168,0.8675280163690926,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.013,39.84443,0.9559720099078033,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.125,27.382622,0.9327133990592584,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.699,17.712568,0.9964561858791654,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.66,30.734768,0.9804718410434079,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.326,16.144653,0.9526352066503944,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.522,28.036028,0.8657442987337411,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.096,24.91544,0.9528405715656357,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.329,24.717346,0.8402460067343648,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.037,24.03675,0.9999349113177624,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.345,26.295572,0.9870902863746063,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.491,20.320713,0.9555238257890719,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.024,15.859972,0.9571585631942352,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.829,19.643908,0.9516568717874372,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.834,24.56169,0.9288769090477678,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.621,19.609856,0.9970892781285474,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.806,41.86221,0.9853190428744127,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+13.94,13.738369,0.9473372700787727,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.702,24.481785,0.9424833888067041,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.022,27.844809,0.953720492277284,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.24,39.430023,0.9503690428707683,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.642,25.884878,0.936564188494694,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.489,27.360325,0.966392153173836,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.346,28.432243,0.9774746451193466,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.446,28.172215,0.9284916973921787,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.735,40.180935,0.883529079734239,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.4,15.839637,0.8536422773891521,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.604,15.966011,0.6442649409991468,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.322,24.934235,0.8400943084977308,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.578,28.249659,0.9142425804785236,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.607,27.502003,0.9725764228799398,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.156,23.50248,0.909505194875724,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,12.394329,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+35.389,36.26626,0.7708744636989548,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.897,26.397352,0.869500153225534,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.107,31.995253,0.7680029138001752,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.743,27.05037,0.9197201645231574,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.375,25.981173,0.8971386999463724,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.308,23.078756,0.9401252950348429,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.93,24.619265,0.9188409850859955,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.227,33.07687,0.9607884847157836,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.556,24.38468,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.613,54.236843,0.9017539585850216,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+36.506,36.552567,0.9878375827189066,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.944,34.18384,0.8014590584043578,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.328,24.20921,0.9689738448220734,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.87,24.98305,0.9704733434724574,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.251,13.314114,0.7553005657340641,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.445,21.981636,0.8789768971777464,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.782,16.826818,0.9882941480217391,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.58,40.64572,0.7559816853964791,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.562,26.392529,0.9557368186578888,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.2144,8.558169,0.8286032671049156,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.868,26.62519,0.9365821823350267,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.18,19.436014,0.6719495941959109,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+25.419,24.982864,0.8860884932944457,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.856,33.383236,0.8765217402871048,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.033,39.676495,0.9068866068877761,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.553,15.073465,0.8640629447282759,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.993,32.06038,0.9824016973567514,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.13,34.03929,0.9763083892036356,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.191,34.980236,0.9449518966087764,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.362,23.26146,0.5038922147815851,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.164,38.143246,0.994579314750143,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.767,26.262049,0.8681149662744292,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.758,28.609667,0.961257795157349,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.626,26.832,0.7926203485314303,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.092,13.534497,0.8844269364986921,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+35.992,36.773346,0.7959251893083369,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.178,15.392337,0.794797605204291,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+36.967,37.189266,0.9419476944452241,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.613,54.312195,0.9214345969062001,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.358,24.819294,0.8592987775956796,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.992,38.047726,0.46307800029429247,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.429,37.898655,0.8773337945298686,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.8929,9.2986355,0.8447878058685763,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+38.353,38.578434,0.9411203205297629,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.464,36.48047,0.9956986312524687,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.428,33.63272,0.9465302294021525,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.15,18.045912,0.9728138578800435,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+10.764,12.715713,0.49024453251583255,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.723,20.084373,0.9056151457899866,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.494,31.31846,0.9541519379398916,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.031,15.55239,0.3526275420220666,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+20.185,19.97332,0.9447126403052339,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.475,14.638177,0.5202517859867842,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+52.184,52.467823,0.9258700566286615,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+53.167,52.37274,0.7925526932859202,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.761,25.057575,0.9225393908051654,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.61,23.946768,0.9120417445019363,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.124,42.99722,0.9668868941126684,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.829,25.318552,0.8666793168634604,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.268,44.293297,0.9933928850094585,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.4,16.128193,0.9290084215033871,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.605,25.566202,0.4877659995741467,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.952,28.947678,0.9988710628707499,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.754,40.571766,0.4300360647282587,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.766,32.39067,0.8368461871750001,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+10.764,15.3302,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.371,13.652626,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.593,21.906908,0.8208039751052185,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.082,30.017424,0.9831337059111266,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.736,18.759161,0.993950725942528,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+35.946,34.09941,0.5177010903724757,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.58,40.907963,0.8244748500494137,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.038,32.578594,0.8800107040813651,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.438,27.316534,0.9682750740591425,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.581,34.94218,0.9056655126015309,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.363,16.33763,0.9933735919461034,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.055,34.07413,0.9950032918730433,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.714,33.664528,0.9870786930010679,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.542,45.72179,0.9530417040426864,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+37.364,37.857227,0.8711770715401261,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.526,28.264263,0.9316386068502198,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.946,21.778585,0.6950903663133496,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.736,29.091597,0.9071239701516395,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.281,26.239729,0.9892206693923027,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.477,26.48399,0.9981744003562216,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.458,23.52126,0.9834777011111856,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.826,27.605125,0.9423111660345865,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.879,25.700026,0.9532547965451703,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.459,29.224796,0.9388298142525171,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,8.543353,0.5969013611876104,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.067,40.78154,0.9254424847230426,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+7.9555,7.856948,0.9742597994488538,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.807,33.723698,0.978242788812213,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.01,25.290447,0.9267517587902835,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.675,28.87875,0.9467838648365758,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+53.34,53.23623,0.9728966933111172,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.38,33.684185,0.6593681535778615,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.146,45.150608,0.9987964492099094,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+34.145,32.614628,0.6002917653654047,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.88,31.897665,0.9953861840568545,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.569,23.419659,0.9609944793158022,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.051,19.834623,0.7953303723286228,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.495,43.31167,0.9521167768108018,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.007,31.981188,0.9932582799248039,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.382,36.381157,0.7390365173111457,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.179,45.14163,0.9902391127844068,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.641,16.223087,0.8908480254688347,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.246,24.734034,0.8725335918924473,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.213,38.971237,0.9368554974114329,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.599,15.87834,0.8117753076673757,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.424,27.263992,0.9582086024149459,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.67,26.342224,0.9143902893831143,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.292,38.110836,0.6914992461272339,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.699,18.269188,0.8510762182633299,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.599,16.297455,0.921241323532834,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.012,40.47151,0.8799830059218277,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.618,26.892149,0.928396762448535,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.647,26.490875,0.9592227615593529,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.07,30.968573,0.9735088226368794,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.136,38.884182,0.9342292416164416,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.265,44.528194,0.9312579105924379,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+41.657,36.639854,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.346,28.419981,0.9806773693578636,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.663,26.496023,0.95638837900386,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.922,21.415438,0.8676941933702725,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.388,26.074558,0.9181341320399647,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.185,20.95327,0.9394758947467814,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.668,25.40842,0.9322020870488641,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.904,42.49348,0.8927790534741059,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.38,32.43853,0.7235292463723186,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.453,33.966484,0.865886340475332,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.022,17.28966,0.9300917064862341,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+45.727,45.43171,0.9228748852607234,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+47.994,48.890755,0.7657823065186298,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+54.496,54.240482,0.9332629544565465,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.84,40.8702,0.9921119626986136,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.177,17.699127,0.6024452155697779,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.908,33.735146,0.9548532433833208,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.868,26.763206,0.9726296431997175,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.657,40.608707,0.7262030872068601,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.863,29.76792,0.9751665355657453,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.622,43.592026,0.9921712168332878,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.477,26.271122,0.9462280205622008,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.427,26.510817,0.9781084786432139,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.975,27.553667,0.8899547139922878,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.772,30.268776,0.8702502313418276,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.546,17.703928,0.9587517852428674,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+28.633,26.191418,0.36229854572095244,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.268,44.191757,0.9800866254024724,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.891,17.58791,0.8179785595797915,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+50.806,50.96995,0.9571785098544479,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.261,25.89713,0.9049628481548774,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.715,21.655111,0.9843580522402771,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.056,20.955292,0.9736966480413117,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.231,29.417124,0.9513875022042598,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.948,54.474968,0.8764517496284313,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.178,17.357018,0.6920598648469511,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.582,30.842888,0.9318603435696882,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.085,25.512077,0.10490332725491336,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.296,40.51755,0.7966819349096543,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+15.183,15.57584,0.897396603687106,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.3842,9.1397295,0.5414843430205079,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+42.47,42.6984,0.9403460154909032,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.029,31.920847,0.9717521854323266,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.736,29.208796,0.8765135185168718,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,19.45581,0.8809497234991659,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.553,14.764541,0.944749028513241,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.652,14.598872,0.9861238816469834,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+37.429,37.891464,0.8792118891603258,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.369,24.59942,0.9398179132148791,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.936,29.636265,0.39934669525821764,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.07,19.09948,0.9923003898903964,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.803,24.48522,0.9170010381941115,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.655,15.622601,0.9915377938001302,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.385,26.34431,0.4882600032238411,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.354,43.479404,0.9672464042674153,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+14.917,14.911834,0.9986506632350988,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.604,17.060934,0.3582889163076033,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+25.642,25.76532,0.96779087436232,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.039,13.749494,0.9243856524788892,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.366,39.281147,0.9778377819395864,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.2409,12.325737,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.104,25.960213,0.9624451056596539,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.246,24.420712,0.9543682027783459,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.48,23.415941,0.983268896841746,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.139,27.15109,0.9968421268531987,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.39,19.316961,0.9809234804577239,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+29.102,29.185266,0.9782521503916024,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.237,25.35924,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.676,28.145496,0.861441108682771,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.678,24.5751,0.9731241848712149,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.011,12.777311,0.6777806505950477,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.0,31.94449,0.985501806888542,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.104,42.114044,0.7414396973101793,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.108,23.932392,0.9541340875720403,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.807,35.12814,0.9161236043388028,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.28,36.127056,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.417,39.705605,0.9246212004173324,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.323,25.972427,0.908436149536621,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.6689,7.8930483,0.9414561254438268,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+17.127,17.189804,0.9835965999445121,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.559,16.612709,0.9859720738133154,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.21,31.065575,0.9622784544022164,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.679,24.582651,0.9748352496362996,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.297,42.24348,0.724837946549636,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+23.768,24.149414,0.900380871146486,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.735,39.600132,0.9647746763052129,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.114,26.226274,0.9706757353190634,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.87,24.904556,0.9909744650446605,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.093,24.26918,0.9539845812760894,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.888,28.373335,0.8732384482797837,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+47.845,48.03773,0.9496617633926406,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+34.082,33.89281,0.9505868739504737,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.691,27.687965,0.9992074101905004,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.793,27.289352,0.8684554703107829,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.032,26.090008,0.7236656329069471,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.117,33.293316,0.6927654864208515,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.929,30.870745,0.9847846676626899,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,8.669821,0.5638700605192334,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.6217,9.060939,0.6240943031060997,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+54.992,54.445816,0.857345662799019,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+41.119,40.77243,0.9094816813302183,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.494,31.858616,0.9047682835291818,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.707,32.952953,0.93576100164833,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.192,34.9433,0.935043184913539,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,7.157488,0.958866738582965,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.94,43.041428,0.7653075560788244,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.832,32.316673,0.8654050700083304,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.979,35.151646,0.9549077708968147,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.198,24.115662,0.9784945591043822,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.951,30.3175,0.9042764000839302,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.281,26.492619,0.9447286853110312,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.411,28.499943,0.9767695974353698,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.353,35.05691,0.13911546422988696,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.835,38.845367,0.9972921960409172,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.316,17.082214,0.9389390047812923,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.132,22.931734,0.9476938111502302,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.773,27.502863,0.9294446057432163,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.399,36.68398,0.9255681267629787,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.034,40.54203,0.8715055517854992,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+14.553,14.73476,0.9525271798428547,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.936,14.836858,0.9741056741360821,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.91,40.755363,0.9596114603933009,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.778,25.177715,0.8956008861728535,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,32.095093,0.9751633193909615,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.238,20.383398,0.7008407194418939,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.122,24.938179,0.5256436790994363,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.627,30.37995,0.9354744592062394,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.315,33.285244,0.9922282152617337,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.48,23.760744,0.9266742238703138,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.849,38.990837,0.9629544648501662,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.723,30.845798,0.9679270377175331,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.39,45.105064,0.925579469059675,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+20.19,19.87675,0.918184458998041,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.174,44.5048,0.9136007284371037,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.388,32.55168,0.9572490584616594,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.95,27.412548,0.8596263252699251,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.037,23.135246,0.9743396757600067,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.952,28.989311,0.9902549186694038,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.864,24.688654,0.784613846799507,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.687,43.486713,0.9476884110054582,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+20.767,20.785027,0.995291759237588,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.627,30.37995,0.9354744592062394,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.841,17.673422,0.9562313244612666,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.057,27.201344,0.9622998238311998,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.753,20.045933,0.9234907408856446,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.668,25.609957,0.9848400480403764,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.445,25.309244,0.2519061678987985,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.859,15.91218,0.9861102657099965,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.723,30.727077,0.9989350276852198,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.419,15.558536,0.9635555846556813,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.344,21.741547,0.8426490113781429,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.037,32.959026,0.9796345515853666,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.469,45.113514,0.8316634749470517,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.383,40.37968,0.99913303565046,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.52,39.676605,0.9590972709625919,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.734,12.871154,0.5134549804495567,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.594,33.75599,0.957691097175786,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.929,29.102737,0.9546226193407207,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.581,17.692682,0.9708304145950255,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+37.275,37.435257,0.9581434977913206,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.194,21.338842,0.9621695308916699,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.024,33.95469,0.9818971046408864,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.273,32.751686,0.8638413156131675,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.767,24.933102,0.9566169585636051,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.97,20.104824,0.9647861541036966,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.417,39.46366,0.9878128576280055,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.9555,7.8895955,0.9827868223310497,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.0,19.075659,0.9802391565765659,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.211,23.898148,0.9182880541000558,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.174,44.543915,0.9033842921820859,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+22.182,21.798128,0.8997389314274391,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.425,29.007977,0.8477360434026167,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.056,21.281187,0.9411848153953429,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.246,27.089144,0.9590317080240967,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.927,30.051699,0.9674307385081423,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.137,45.16215,0.9934308813048575,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.32,18.196848,0.7066510042140512,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+15.655,15.739411,0.9779531318216799,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+29.894,30.587152,0.8189598834527706,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.211,23.800995,0.8929133516870666,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.044,34.1876,0.9624942370137203,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.754,38.44427,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.348,31.408596,0.9841733035234934,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.471,22.212225,0.9324121825706333,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.486,18.02957,0.8807878347310304,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+15.573,15.215765,0.9066960475355104,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.037,22.554121,0.8738798898304936,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.953,22.488794,0.878757053497959,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.715,17.706419,0.7410575384301596,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.2409,7.506578,0.93060925018399,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.225,24.175447,0.9870576862386329,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.767,26.094849,0.9143712872500684,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.292,28.44382,0.6991631634718296,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+53.802,53.776333,0.9932961606451483,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.715,27.5312,0.9519945462276369,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.428,38.25166,0.9539427112237027,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.608,35.777172,0.9558150111600625,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.963,32.158367,0.9489732867802259,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.576,27.680292,0.9727605977067988,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.8841,8.151068,0.9302723845699025,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.272,23.454765,0.95226468099738,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.896,26.023825,0.7054305954074369,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.876,12.947643,0.7575283745370893,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+38.307,37.69286,0.839596562607489,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.423,33.615574,0.9497028443463831,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.362,21.558607,0.9486494335223671,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.738,39.29751,0.8849507405783049,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.506,36.451775,0.9858372096811248,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.029,16.281805,0.9339714494654161,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.477,26.335138,0.96294804445664,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.856,41.44993,0.8939406943583428,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+43.332,40.017162,0.13421849338934289,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.84,41.04705,0.9459217944927798,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.743,27.049086,0.9200554318139527,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.524,35.224583,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.191,35.04792,0.9626298982152499,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.984,17.287329,0.9207754883135874,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.356,31.21596,0.9634237194968791,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.788,38.92952,0.9630373760028285,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.643,26.454536,0.9507763931272519,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.042,20.068087,0.7320029184146335,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.826,27.578058,0.9352416591643429,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.137,45.276627,0.9635318140553133,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.103,26.152388,0.9871007598657233,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.362,21.36332,0.9996553950418958,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.657,41.65107,0.9984510870359342,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.91,41.031437,0.9682826581739037,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+21.814,21.473515,0.9110707586182866,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.343,19.997509,0.829052929388736,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.944,31.491718,0.09832035549465468,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.11,20.624435,0.8731784568559695,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.925,25.27766,0.9078908664309907,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.273,33.43122,0.9586752546302665,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.34,28.722212,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+10.858,10.641005,0.943324332827666,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.908,33.957897,0.9869676692128126,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.61,40.827557,0.9431777637322298,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.575,25.428265,0.9616751127659199,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.695,31.938417,0.9364233383717667,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.613,53.46768,0.700861598673234,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.607,36.183956,0.849308469912189,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.523,41.486168,0.9903800585556548,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.89,36.20125,0.9187070575102789,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+53.167,52.53652,0.8353284157100155,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+44.771,45.00209,0.9396429445388879,1,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.578,25.227798,0.9085330731682663,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.888,28.323267,0.8863153671258055,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.114,27.167292,0.9860810929721825,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.786,31.375162,0.8926958513911356,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.296,40.83686,0.8800802962053687,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.905,40.20936,0.9205066009573595,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+21.65,20.895247,0.8028707040721778,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.848,17.706055,0.9629262007713999,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.688,38.770706,0.4992341415633814,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.762,30.381445,0.9006052262387331,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.667,9.506974,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.535,31.364594,0.43312524245406236,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.391,17.094858,0.8161637323281322,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.0,7.837161,0.781347191621967,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.0,31.969923,0.9921443834939841,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.323,26.341505,0.9951667827505506,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.688,40.739326,0.9865943617878051,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+14.342,13.893659,0.8829005526994971,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.593,24.211432,0.5772921024184293,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.912,14.493892,0.8907969393022123,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.875,19.805588,0.9818706578802124,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.831,20.0564,0.941129120175267,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,32.122334,0.9680484792020517,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.935,38.847843,0.9772360583540474,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+12.168,12.211749,0.9885734550669032,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.247,22.967375,0.926966461372833,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.039,13.749494,0.9243856524788892,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.037,33.39843,0.9056004159485985,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.391,54.267097,0.9676386819426964,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.9,19.869205,0.9919569725656083,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.67,26.972359,0.9210288407883943,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.458,29.227003,0.9396673786994808,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.471,42.36389,0.9720250342231718,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+21.194,20.980263,0.9441753199223017,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.603,26.490248,0.9705509461433198,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.621,20.471502,0.7778626774672937,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,19.458836,0.8801596285166977,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.759,23.068623,0.8196846865003197,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.088,12.999074,0.9767739753387151,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.454,30.26887,0.9516469084206974,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.867,13.540052,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+12.319,12.743365,0.8891627120214262,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.343,21.07787,0.9307522179208845,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.752,41.84528,0.9756368662560659,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.714,33.664528,0.9870786930010679,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.012,39.872196,0.9634855282387865,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.556,43.995876,0.8537048333835651,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+30.082,30.786959,0.8158762931830356,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,32.01072,0.9972002939461089,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.569,26.560316,0.9977319033272259,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.222,42.68119,0.8800669373232441,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.733,31.71454,0.9951786750250909,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.185,20.004648,0.9528950552403161,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.772,29.994074,0.9419979297403263,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.89,36.192356,0.9210295182973324,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.104,43.101448,0.999333474677186,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+53.96,53.07472,0.7687789126113799,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.33,31.176085,0.9597997879514166,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.905,39.792,0.9704861962155512,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.419,13.558444,0.5140531411351488,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.17,21.45118,0.9265605020023457,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.3,17.29979,0.999945002215596,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.399,34.87746,0.8750339306585808,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.811,36.3872,0.8495061191962272,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.292,27.229813,0.9837576717165747,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.329,25.406862,0.9796636486015935,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.9863,9.301559,0.8211569421177597,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.643,26.377895,0.9307589930102673,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.663,17.938427,0.9280629697360178,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+17.577,17.468307,0.9716112914705858,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+17.577,18.067753,0.871823367243113,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.6689,7.7198606,0.9866899349847216,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.835,40.035034,0.9477543366105019,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.618,26.398201,0.9425920851524898,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.07,18.784704,0.9254853949509176,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.469,39.770638,0.9212172042146307,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.439,31.358158,0.978885417996239,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.01,25.973404,0.7483746150371549,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.101,22.433321,0.8256131407873584,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.568,23.172262,0.8966397425107349,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.554,29.30835,0.9358401267216312,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.365,35.0289,0.8266001158819525,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.105,22.349197,0.8025966915600986,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.974,26.84671,0.9667539828003597,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.949,16.779694,0.9557799321384453,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.876,31.923502,0.9875932610397129,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.23,26.49074,0.9318990133886786,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+12.497,12.72783,0.9397109883557007,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.912,15.169426,0.9327645390280608,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.902,17.24008,0.9116990525102471,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.921,32.52556,0.8967171259875303,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.39,44.91698,0.8764550893489624,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.382,35.301266,0.9789135226611392,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.543,32.679348,0.9643881295584809,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.211,27.721338,0.08315692831271237,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.485,33.677673,0.9496768678566183,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.635,45.726105,0.7626113893320934,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+43.244,43.283165,0.9897707468700081,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.631,26.41855,0.9445116552860111,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.8128,9.32201,0.605818966179335,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+28.526,28.68675,0.9580146156645213,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.578,28.225449,0.907919329777093,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.961332,0.9899006333041753,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.903,21.675398,0.9405540386323914,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.7409,7.6994843,0.9891829076345565,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.413,34.017784,0.8967760612944704,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+10.324,11.977449,0.5681459947841508,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+36.022,35.456875,0.8523985323849594,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.413,41.34981,0.9834962090612428,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.093,24.8709,0.7968254233320945,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.039,13.749494,0.9243856524788892,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.104,42.187103,0.7605215372902943,1,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.223,35.12399,0.9741399700370742,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.48,24.15804,0.822907253780036,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.689,42.85866,0.9556871452966711,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.896,25.444386,0.8567706490070364,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.385,35.675144,0.9242190709650188,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.9555,8.081979,0.966965801984575,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.323,26.27336,0.9870346589054241,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.785,26.902824,0.9692261890041661,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.348,31.394962,0.9877342107963073,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.134,26.058178,0.9801965173522661,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.191,21.164259,0.2094646327365438,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.259,19.217924,0.9892716499472367,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.194,31.231493,0.7290237601697174,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.729,26.211653,0.8739389765806069,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+45.956,46.08382,0.966615412295743,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+15.717,16.350187,0.8346218097554808,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+12.497,12.5336485,0.9904280122397744,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.366,39.044033,0.9159074869581754,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.768,16.782063,0.9963270965143373,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+33.523,33.495354,0.9927792372666049,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.322,24.78585,0.8788498124423064,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.725,13.809166,0.9780172261599172,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.0,17.04832,0.4902532345203433,1,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.253,44.186398,0.9826045275914944,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.804,24.345499,0.8802470311550866,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+50.806,51.04266,0.9381883328483394,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+41.911,41.167072,0.805698223860659,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.704,24.787909,0.7607318639621716,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.811,22.93122,0.9686007326790534,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.034,29.382998,0.9088475449200016,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.766,32.704453,0.7548915177198866,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.715,21.414892,0.9216167392062441,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.153,19.319092,0.9566195330975704,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+54.073,53.22319,0.7780435763391689,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+14.745,14.813934,0.9819954789387287,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.0,19.34218,0.9106281021754229,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.261,25.935589,0.91500791450197,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.428,33.85072,0.8895925774940684,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.616,23.66494,0.9872177018938215,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.111,26.675161,0.3302828967093199,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.364,27.538836,0.7844805050697542,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.085,23.441662,0.6456620680489527,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+11.345,10.962016,0.899970856685735,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+42.484,42.461006,0.9939943854155813,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.486,26.749727,0.8076975726643402,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.719,28.68832,0.9919869264313743,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.477,26.266335,0.9449776180363526,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.538,37.75173,0.9441767227643376,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+12.651,13.038384,0.8988215066107089,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+7.0,16.516512,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+15.858,16.170963,0.9182590965709629,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+53.802,53.725895,0.9801225971417501,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.831,20.02552,0.9491944655511562,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.402,34.028122,0.6411654731081744,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.781,26.508991,0.9289557511614536,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.947,39.527073,0.8903218959394236,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,14.468923,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.582,30.861996,0.9268696931697092,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.353,38.208862,0.9623535861581279,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.87,37.119354,0.9348727396060468,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.379,31.1053,0.6673305813606749,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.946,24.34763,0.6339172353946592,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.013,39.724213,0.9245734559639153,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.364,31.395334,0.9918160068676264,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.989,42.94562,0.9886702412040881,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.618,24.799416,0.9526172088247152,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.581,17.40752,0.9546899318464155,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.631,26.502316,0.9663897141416582,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.652,15.892854,0.6759092533397126,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+18.649,19.242514,0.8449839184029283,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.184,16.093489,0.9763599237217611,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+45.489,44.67511,0.7874251781097107,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.949,19.854767,0.24106111892408533,1,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.597,39.593365,0.9990505230324678,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.88,13.806367,0.45840087911155625,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.255,27.226774,0.7461884331803681,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.775,26.782143,0.9981344592116346,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.496,33.453106,0.7500195509445136,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.349,17.948553,0.6342261196903267,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.759,23.294743,0.8787435391873128,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.19,20.189604,0.9998965204730398,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.538,21.46042,0.9797375289586425,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.695,31.929827,0.9386670885615755,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+8.8215,9.555422,0.8083115950297823,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.936,14.697592,0.9377316639264934,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+25.77,25.843529,0.9807954910485842,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.108,24.597649,0.8721117708421104,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.904,42.335297,0.851463960614069,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+41.755,42.43033,0.8236152506205686,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.31,24.696062,0.5784657551376076,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.361,23.721962,0.8330936963158199,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.811,44.060028,0.9349579303770197,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.84,40.826202,0.9963962901036709,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+45.39,43.003746,0.37674940486970243,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.104,31.241991,0.9639589914116097,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+48.45,48.82742,0.9014242428821745,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+51.263,51.046997,0.9435835597035035,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.963,24.279907,0.8215873149250369,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.65,20.923414,0.8102276540728653,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.583,26.626232,0.9887084686495943,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.657,21.431269,0.9410426660493922,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.657,20.876806,0.796226126822694,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.266,54.02127,0.9360807141309713,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+45.259,45.302174,0.9887237564395204,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.103,26.062157,0.989332390616229,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.273,21.28693,0.9963616893236578,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+51.263,50.9577,0.9202603145022445,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+10.858,10.446833,0.8926097997852772,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.296,41.104553,0.9499972259654244,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.459,29.224796,0.9388298142525171,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.647,20.14697,0.8694005195581357,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.221,30.280188,0.9845411629795682,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.427,26.365553,0.9839510208115283,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.725,13.189122,0.8600374635984439,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+28.364,28.205116,0.9585021630525677,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.663,19.090311,0.6272096458285661,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.323,21.686005,0.9051891122281921,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.642,25.685484,0.9886427064437651,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.641,16.607767,0.9913201101782521,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.418,39.67854,0.9319513928003029,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.998081,0.9994988426529867,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.72,21.573582,0.9617579282702615,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.727,54.445816,0.926559338281111,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+22.491,23.560501,0.720663766156558,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.008,16.87718,0.704648295763106,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.903,17.105816,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.814,22.903131,0.7155366295882837,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+11.541,12.556307,0.7348184223828269,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.628,40.02465,0.8424149758787713,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.0,31.94449,0.985501806888542,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.636,31.208113,0.8882428242604382,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.936,29.71273,0.41931826388819904,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.082,33.888504,0.9494620098455473,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.73,38.89557,0.9567561188995328,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.785,27.08715,0.9210832009173264,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.18,14.430532,0.9345650110609212,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+18.199,17.68026,0.8645135001282902,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+53.802,53.743244,0.9846539363350231,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.888,28.31788,0.8877221945094689,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.302,31.67912,0.8373136763131268,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.961,34.9636,0.9993208809816263,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.896,25.513393,0.838746918574691,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.772,30.036907,0.9308105633965125,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.388,26.018095,0.9033868547600111,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+51.722,51.04266,0.8225674152965802,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.031,27.759748,0.667969842926742,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.104,28.2886,0.9517852517605532,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.222,42.334156,0.970706673565464,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+17.127,17.18546,0.9847314274161784,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+29.554,29.354038,0.9477732510659209,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.169,27.078981,0.23996034623993556,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.107,34.13981,0.7473854041630644,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.688,40.57815,0.9713094173997556,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.237,20.582455,0.6485891936074055,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.464,35.395336,0.7208824421297642,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.9866,13.96175,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.575,22.054306,0.8640032322787308,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.486,19.301456,0.9518002366641299,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.875,16.17623,0.03394149937138491,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.391,23.447191,0.7534925534252552,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.811,43.970993,0.9582124283477738,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.0,19.285936,0.9253180900966225,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.766,33.19348,0.6271651414620121,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.968,26.817629,0.9607255122526404,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.738,38.434998,0.6596770259174889,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.247,30.81874,0.8506706215593912,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.13,33.598576,0.8612006169217508,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.251,14.714948,0.8788244317618734,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.917,14.78716,0.9660878898876621,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.261,32.840126,0.8487417296999484,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.104,28.883698,0.7963557342825921,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.535,32.335773,0.6867815999466209,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,18.63299,0.9041429467644702,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.321,15.572754,0.6730623069787613,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.975,28.028059,0.9861418535679088,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.936,29.049011,0.507149327046462,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.315,33.327766,0.9966656198333822,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.622,43.727898,0.9723412635127996,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+44.771,44.982086,0.9448677340572527,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.032,25.240902,0.9454382204953882,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.298,44.422436,0.9674994100170604,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.548,24.851503,0.8180864469001979,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.031,27.967703,0.72228414037223,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.542,16.362274,0.9530585461178226,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.32,19.943401,0.8371777441080219,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+17.305,16.882542,0.8896607747467299,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+13.615,13.750733,0.9645486573307198,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+8.0358,8.413215,0.9014254436671333,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.067,20.858654,0.945583430587601,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.49,17.769001,0.8116868289853798,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.454,27.085323,0.9037076711836871,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.393,46.520176,0.966783721457405,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.474,24.493073,0.9950185716922756,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.649,19.10495,0.8809133133717522,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.124,43.122402,0.9995826784060817,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+23.864,24.280851,0.89112522625827,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.84,33.10964,0.9295748986827471,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.834,24.196325,0.8334497750870614,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.237,20.495052,0.6714172594816951,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.599,16.782063,0.9521870544144372,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+31.458,32.19786,0.8067604542569121,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.63,54.285225,0.9099503740430458,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.0,16.821266,0.4309502793482244,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+25.704,24.911757,0.793078930419691,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.569,39.40652,0.7812532231248976,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.55,25.553434,0.7379193170279164,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.302,32.856277,0.8552317711459496,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.922,30.024593,0.7656120285956993,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.902,16.190056,0.8140518054509849,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.727,21.382135,0.9099269920139814,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.961,26.749935,0.9448733055719337,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.868,54.465313,0.8948247159917406,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+43.749,43.773148,0.9936930453812096,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.523,33.469696,0.9860778767973979,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.857,25.281202,0.8496110414186911,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.169,24.187431,0.9951860359604386,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.348,31.408596,0.9841733035234934,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.48,41.150623,0.56366045120976,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.707,33.35713,0.8301971383665245,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.989,38.420315,0.8514687031766388,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.77,28.13117,0.9056682186519365,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.828,43.088264,0.8067931500412051,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.243,25.73574,0.8713041801876465,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.961004,0.9898149483502128,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.196,39.62288,0.8503101549214382,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.482,34.11289,0.9035940569200799,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.39,19.903975,0.8657582394764841,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+54.63,54.28764,0.9105810551576768,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+41.896,41.857388,0.9899150562738677,1,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.473,27.466162,0.9982139549221789,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.857,38.039864,0.9522390153646585,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.47,42.377808,0.9759208540909242,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.375,26.433605,0.9846932796776051,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.846,36.821545,0.993612660938353,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.165,30.775572,0.8982877152522764,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.083,27.332428,0.9348534824108123,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.302,32.35345,0.9865618971536194,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.771,44.893692,0.9679548474667777,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+42.515,42.925682,0.8927365457662482,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.93,25.249392,0.916580137758861,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.698,18.31981,0.9012231701853239,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+16.768,16.22446,0.8580363791762767,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.49,25.785831,0.8160826663909911,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.244,21.890055,0.9075552643710729,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.359,14.487104,0.9665412170963041,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.582,30.174675,0.8936133539221262,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.165,31.207775,0.988827837753831,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.868,25.893915,0.7455849401008974,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.39,19.214293,0.954108075214156,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.246,27.09744,0.9611987402900088,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.274,25.6601,0.839659582894792,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.967,37.393272,0.8886646054573081,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.626,25.587622,0.7488401075165863,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.125,27.39989,0.9282029829361391,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.749,43.62282,0.9670443153071576,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.401,35.865967,0.87855826041942,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.58,19.755554,0.9541481080217163,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.218,25.83941,0.9011186743949567,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.983,26.464546,0.8645883289978533,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.997,46.109066,0.7680861318245331,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.324,33.414318,0.9764103901669714,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.391,14.738238,0.9093070135479024,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+28.957,29.113264,0.9591863713586721,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.146,32.411896,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.876,32.326084,0.8824453683192952,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.979,34.160446,0.786207096745566,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.249,33.080624,0.7827934799159407,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.592,42.81379,0.9420722365294719,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.545,26.696743,0.9603672016872498,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.562,26.641508,0.9792337811362772,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.752,41.650913,0.9735977875311721,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.191,23.233578,0.7499369267368132,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.411,30.191664,0.5349196891092691,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.794,20.954784,0.6968220592329324,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.861,45.22856,0.9039989601736921,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.475,16.576036,0.9736109272192296,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.828,42.452557,0.6407566323320253,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.51,26.343525,0.9565194291592619,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.78,16.327765,0.8818834703032887,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.81,24.912552,0.9732151225121225,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.259,20.084028,0.7845160862450558,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.297,43.327217,0.9921077860552746,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.951,30.308374,0.9066596374080966,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.15,27.44942,0.8170201793477417,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.761,45.069805,0.9193451354283781,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+11.94,11.546146,0.897131865076789,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.017,27.548424,0.8612007843063125,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.974,20.192142,0.943024742360493,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.703,37.157455,0.8575126647669639,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.344,21.166336,0.9535970780461503,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.012,25.849218,0.9574840942830523,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.328,24.923409,0.8444890140648805,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.562,44.534607,0.992845378080372,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.0,20.136518,0.7031599202153502,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.44,27.161459,0.9272496282262719,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.834,24.461184,0.902626426698348,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.835,40.070385,0.938521284652705,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.218,25.965683,0.9340989128087921,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.165,37.790287,0.9021310839721642,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.72,17.93295,0.010884096721478387,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+19.581,19.738562,0.9588474734170367,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+53.572,53.71757,0.9619791628360463,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.738,37.217278,0.34162842552210826,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.022,16.326809,0.9203888817866543,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.24,39.35871,0.9689945606541991,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.579,43.61751,0.9899413595620612,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.503,33.698902,0.9488335605250663,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.415,18.122662,0.9236459781101447,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.039,14.077414,0.9899670052680493,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.224,39.112286,0.7096383443757344,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.605,25.449238,0.5183151765034645,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.818,29.974663,0.9590822382348544,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,19.661478,0.8272327298897305,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+37.485,37.36022,0.9674099868078968,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.218,26.311983,0.9754531457587297,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.7839,9.829329,0.9881348074842808,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.871,26.890224,0.994978885609877,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.793,28.068947,0.9279271889740872,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.91,40.70008,0.9451725493139449,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+17.3,16.856743,0.8842284682259077,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+25.704,25.022835,0.8220907598610537,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.533,34.732136,0.947988985853265,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.5978,13.193125,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+51.722,52.27384,0.8558679121855545,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.54,29.487883,0.9863877893125146,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.127,15.890239,0.9381618283001391,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+18.007,17.535824,0.8769364714056702,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.275,26.561714,0.8137013818867057,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.7841,9.723429,0.9841536533730747,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.925,40.054234,0.9662463054261512,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.674,39.30165,0.9027485177943778,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.976,16.366463,0.8980175127316389,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+54.948,54.474968,0.8764517496284313,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+54.153,54.201847,0.9872419407724259,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.343,19.34782,0.9987410210080622,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.835,35.353966,0.8644546126455118,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.134,23.104761,0.9923632826466047,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.894627,0.9724781920545784,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.553,14.727648,0.9543848495714954,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.333,43.468803,0.9645303665820584,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.856,33.732296,0.9676905313032096,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.964,30.887663,0.9800619919745454,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.49,25.679806,0.7883904848743185,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.14,16.52502,0.8994389025721292,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.298,44.857296,0.8539210145297389,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.206,28.989748,0.9435185068893854,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.761,24.358004,0.8947439210581748,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.031,30.9139,0.5082171488841292,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+53.109,53.279526,0.955461455113281,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+23.863,23.97359,0.9711154744881454,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.261,25.84432,0.8911700614085991,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.944109,0.9854021732211438,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.11,21.227283,0.9693674695445367,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.662,24.156895,0.8680747341995338,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.108,23.30929,0.7913899644020359,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.963,26.942097,0.9945404018250041,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.232,42.275963,0.9885176263377132,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.0,18.761063,0.9375934560884253,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.767,25.058886,0.9237642512440395,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.49,33.8303,0.8276969629996055,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.644,22.05883,0.8471632135806241,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.52,38.816376,0.8162248237076337,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.09,17.093134,0.9991814695688563,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+18.18,18.112705,0.9824237044412067,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+23.863,24.107346,0.9361809216882931,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.122,22.199533,0.7590667940833056,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.969923,0.9921443834939841,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.424,34.96823,0.8578556915277766,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.832,33.61173,0.7963475962046394,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.964,26.993204,0.9923723612663777,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.569,26.31878,0.9346468541406691,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.038,33.00041,0.9901816281436661,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.198,24.240885,0.9887991950671277,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.249,33.068645,0.7859219770722461,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.007,33.482952,0.6145053927667334,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,19.82186,0.7853437471054797,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+13.618,8.103173,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.105,26.276386,0.9552367054717104,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.635,45.629208,0.7373034414762611,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+44.338,44.5646,0.9408152820936562,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.225,16.495766,0.9292804214153844,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.919,27.073591,0.9596232928876404,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.474,24.641834,0.9561644304169757,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.615,13.458111,0.9590231036605797,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+36.967,37.469574,0.868735879304308,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+46.116,46.072178,0.9885543792049434,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+32.0,31.9359,0.9832580566987332,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.099,24.746183,0.5697825774048348,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+11.397,11.688944,0.9237490272196612,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+14.391,14.534081,0.9626294578344406,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.222,31.202087,0.7336154733800868,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.094,27.231728,0.4416604362933211,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.088,13.139889,0.9864475017620593,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+53.917,53.89766,0.9949485252387474,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.266,19.412804,0.9616572823248016,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+29.818,30.249365,0.8873345398363557,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.437,26.43992,0.9992372325398261,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.222,32.15173,0.9816465140113396,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+22.781,22.611895,0.9558324311104714,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.91,23.812424,0.9745146643627318,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+47.257,40.48398,0.0,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.992,36.454666,0.879159155052844,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+41.413,40.78576,0.8361748794361522,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.829,19.05943,0.7990006574415067,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+41.806,41.209423,0.8441838401269872,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.863,29.271639,0.8455461232906296,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.581,34.24461,0.9121403778473132,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.703,37.456,0.9354879655461908,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.321,24.923735,0.8425755415118041,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.134,25.310442,0.7849000823699018,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.419,14.99891,0.890279334429385,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+40.356,40.53288,0.9538021241336567,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+31.766,32.115753,0.908650178595579,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.486,26.63276,0.7771473993983484,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+49.885,50.540253,0.8288586915614692,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+43.354,43.291553,0.983689992558985,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.477,25.772875,0.8160939967316472,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.532,31.568422,0.9904870850411749,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.346,28.231447,0.9700806832038938,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.452,36.652634,0.9475977603095115,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+43.156,43.741985,0.8469501967997258,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+22.81,23.110624,0.9214818352205865,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.694,15.252459,0.8541397343417579,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+42.754,42.624474,0.9661698106816708,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+33.315,33.29077,0.9936719071023344,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.992,54.467438,0.8629928990671525,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+29.235,29.226707,0.9978341234846297,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.289,38.75643,0.8609018195385703,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+12.651,13.000091,0.9088232323124833,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+17.091,16.508577,0.8478807075023318,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+34.979,35.3256,0.9094738222265337,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.51,26.08273,0.8884038761057669,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.847,39.054424,0.7929921574660804,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.0,31.932236,0.982301075323373,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+37.363,37.62969,0.930345377788777,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.52,39.251247,0.9298062082049773,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.3459,8.793986,0.855849153557191,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.975,27.747356,0.9405432104454178,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.894,35.15913,0.9307523454519783,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.767,25.892168,0.9673081492437754,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+29.205,28.830627,0.9022199970569507,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+9.9866,12.327516,0.38859104597912175,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+21.723,21.980883,0.9326452615867978,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.243,25.170595,0.9810890397301668,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.401,42.39951,0.9996106874226605,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.059,39.372017,0.9182450920626726,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.063,21.75282,0.5586468372421198,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+47.561,47.286453,0.9282928684455192,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+39.34,38.122467,0.6820002599551105,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.968,26.749374,0.9428985583134064,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+38.367,38.03782,0.9140232708351939,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.95,26.991339,0.7496133205704503,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.114,24.891872,0.6808002162701128,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.575,25.072199,0.8686765494480462,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+52.184,52.137123,0.9877565207671121,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+36.962,36.092644,0.7729383312802944,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.362,21.829386,0.8779264673930596,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+28.676,29.162687,0.8728852190314291,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.484,17.188738,0.9228823498150834,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+9.7839,9.605652,0.9534444934684119,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+37.891,38.02374,0.9653307756417756,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.375,54.221294,0.9598546063952187,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+27.576,27.316685,0.9322710813708638,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+15.559,15.7267885,0.9561763764936966,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.96,27.415596,0.8578105614617919,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.057,26.597664,0.8800289011743782,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+39.059,38.49846,0.8535958022686577,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.767,25.811478,0.7504331581953102,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.26,27.19986,0.9842923139465272,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.84,33.35277,0.8660723844297915,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.699,20.382534,0.29910470454029026,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.691,27.96235,0.9291275873549415,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.67,33.50041,0.5219272556278545,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.17,25.910414,0.9322003055988904,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+32.781,31.587244,0.6882104224586987,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+42.182,42.013996,0.9561201293031032,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+46.674,46.64051,0.9912531045442531,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+17.546,16.37658,0.6945663928565027,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+30.608,30.4772,0.96583705814464,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.132,36.243977,0.7095698601781102,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+20.623,21.664175,0.7280620720999097,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.868,54.465313,0.8948247159917406,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+38.835,39.10924,0.9283725992915182,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.856,32.320053,0.5988357348914337,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+14.011,13.310273,0.8169815872430115,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.771,44.710033,0.9840765233643296,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+19.0,19.821356,0.7854752635464454,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+35.402,34.14559,0.6718466646467949,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.187,15.656785,0.8615164974935439,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.622,43.72158,0.9739911970449148,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+18.383,18.441294,0.984774632559709,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+15.263,15.821932,0.8540161248286368,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+43.98,44.172,0.9498525020855073,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+23.768,23.817587,0.9870487112378743,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+18.951,13.358285,0.0,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.593,21.81538,0.7968983711180169,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.564,37.753777,0.4280660998857664,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+23.61,23.853634,0.9363668062288847,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+24.618,24.674398,0.9852696524728103,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+36.846,37.36453,0.8645687768869623,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+34.044,34.287228,0.9364729120993165,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+54.709,54.356907,0.9080390256797576,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+16.78,16.900314,0.9685758601303245,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+24.512,23.859219,0.8295041503416491,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+47.079,46.770958,0.9195444426166407,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+54.232,54.201847,0.9921245484234786,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+40.412,30.250536,0.0,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+27.486,29.281858,0.5309510808694613,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+30.247,32.4166,0.43333607526496953,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.503,44.55553,0.9862798780800287,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+24.225,24.729073,0.8683444704346079,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.0,18.249012,0.8038541880030656,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+26.477,26.381117,0.9749568903881524,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.0,7.0813007,0.9787655746357456,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+32.543,32.6542,0.9709559809133742,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.896,36.32756,0.8872834596477538,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.893,24.195272,0.3986840078242717,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+13.725,14.227003,0.868884983080243,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+12.498,12.589167,0.9761887610518644,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+22.182,21.841982,0.9111928178315433,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.91,41.07859,0.9559669405468046,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+35.89,35.391003,0.8696700365991408,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+40.034,39.48155,0.8557086338195049,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+19.89,20.142925,0.933940048918799,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+7.8128,8.5192175,0.8154952792931217,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+42.401,42.21918,0.9525118601701545,1,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.261,25.70411,0.8545492087880313,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.022,15.979105,0.9887965248848417,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+39.289,39.51465,0.9410643104672982,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+25.947,25.707119,0.9373469942780558,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.641,31.523516,0.44694765626767774,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+35.402,35.66951,0.9301307828105883,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+33.324,33.4986,0.9543973276919996,1,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+31.88,31.78436,0.975020624052514,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.089,43.807934,0.9265900971869097,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+25.623,25.336164,0.9250832415865244,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+26.663,26.308445,0.9073960139024502,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+17.8,15.234958,0.33005280869584996,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+44.338,44.104404,0.9389886542304298,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+12.652,12.178982,0.876455360352538,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
+27.715,27.478453,0.9382177008681424,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+44.253,44.557354,0.9205077088837407,0,High,Severe motor impairment likely,Immediate clinical intervention recommended,Stage 3 – Severe
+26.315,25.801123,0.8657836261349366,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+21.371,20.929989,0.884815087347469,0,Medium,Moderate motor symptoms observed,Neurological consultation advised,Stage 2 – Mild to Moderate
+16.4,16.296833,0.9730544731868103,0,Low,Minimal motor impairment detected,Routine monitoring recommended,Stage 1 – Mild
